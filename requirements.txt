@@ -1,0 +1,5 @@
+# requirements.txt
+
+aiohttp>=3.8.0
+python-telegram-bot>=20.0
+firebase-admin>=6.0.0
